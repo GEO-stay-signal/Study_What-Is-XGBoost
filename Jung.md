@@ -148,11 +148,12 @@ XGBoost는 결정 트리 기반이므로, 딥러닝이나 선형 회귀 모델�
   
 <details>
     <summary>래퍼 API와 네이티브 API</summary>
-    - 네이티브 API ; XGBoost 자체가 원래 가지고 있는 고유 인터페이스 (xgboost.train, xgb.DMatrix)
-        => 전용 포맷인 DMatrix로 감싸서 사용, 조기 종료/ 커스텀 목적 함수/ 세부 학습 제어 등 모델 내의 세부 기능을 직접 다룰 수 있음
-
-    - Scikit-learn 래퍼 API ; Scikit-learn 표준 사용법에 맞춰 감싼(Wrapper) 인터페이스 (XGBClassifier, XGBRegressor)
-        => fit(), predict()과 같이 사용하여 기존 Scikit-learn 파이프라인에 이어붙이기 편함
+    
+    - 네이티브 API ; XGBoost 자체가 원래 가지고 있는 고유 인터페이스 (xgboost.train, xgb.DMatrix)  
+        => 전용 포맷인 DMatrix로 감싸서 사용, 조기 종료/ 커스텀 목적 함수/ 세부 학습 제어 등 모델 내의 세부 기능을 직접 다룰 수 있음  
+      
+    - Scikit-learn 래퍼 API ; Scikit-learn 표준 사용법에 맞춰 감싼(Wrapper) 인터페이스 (XGBClassifier, XGBRegressor)  
+        => fit(), predict()과 같이 사용하여 기존 Scikit-learn 파이프라인에 이어붙이기 편함  
     
 </details>
 
